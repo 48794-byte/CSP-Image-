@@ -3,7 +3,7 @@
 
 <h1>Example Screenshots</h1>
 <p>
-<img src="img1.png" width="350" height="210"><img src="img2.png" width="350" height="210">
-<img src="img3.png" width="350" height="210"><img src="img4.png" width="350" height="210">
-<img src="img5.png" width="350" height="210"><img src="img6.png" width="350" height="210">
+<img src="img1.png" width="400" height="240">&nbsp;&nbsp;<img src="img2.png" width="400" height="240">
+<img src="img3.png" width="400" height="240">&nbsp;&nbsp;<img src="img4.png" width="400" height="240">
+<img src="img5.png" width="400" height="240">&nbsp;&nbsp;<img src="img6.png" width="400" height="240">
 </p>
